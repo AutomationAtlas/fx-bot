@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 export const config = {
-  port:         parseInt(process.env.PORT ?? "8080", 10),
+  port:         parseInt(process.env.PORT ?? "8081", 10),
   nodeEnv:      process.env.NODE_ENV ?? "development",
   paperTrading: process.env.PAPER_TRADING !== "false", // default true
   paperBalance: parseFloat(process.env.PAPER_BALANCE ?? "10000"), // USD

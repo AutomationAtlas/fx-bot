@@ -15,4 +15,4 @@ echo "► Starting PM2 apps…"
 cd "$ROOT" && pm2 start ecosystem.config.js
 
 pm2 save
-echo "✓ fx-bot started. Dashboard → http://localhost:3001  Backend → http://localhost:8080"
+echo "✓ fx-bot started. Dashboard → http://localhost:3001  Backend → http://localhost:8081"

@@ -14,7 +14,7 @@ module.exports = {
       restart_delay: 2000,
       env: {
         NODE_ENV: "production",
-        PORT: "8080",
+        PORT: "8081",
         PAPER_TRADING: "true",
         STRATEGY_ENABLED: "true",
         OANDA_API_KEY: "",
