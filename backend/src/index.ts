@@ -15,6 +15,7 @@ import statusRouter    from "./routes/status";
 import strategyRouter  from "./routes/strategy";
 import configRouter    from "./routes/config";
 import instrumentsRouter from "./routes/instruments";
+import pricesRouter      from "./routes/prices";
 import { initBroadcaster } from "./ws/broadcaster";
 import { initPriceFeed } from "./priceFeed";
 import { initStrategy } from "./strategy";
@@ -32,6 +33,7 @@ app.use("/api", statusRouter);
 app.use("/api", strategyRouter);
 app.use("/api", configRouter);
 app.use("/api", instrumentsRouter);
+app.use("/api", pricesRouter);
 
 app.use((_req, res) => {
   res.status(404).json({ error: "Not found" });
